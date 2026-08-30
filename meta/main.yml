@@ -1,0 +1,16 @@
+---
+galaxy_info:
+  role_name: k3s_server
+  author: acheng
+  description: Install and configure a k3s control-plane (server) node.
+  license: MIT
+  min_ansible_version: "2.14"
+  platforms:
+    - name: Debian
+      versions:
+        - all
+    - name: Ubuntu
+      versions:
+        - all
+
+dependencies: []

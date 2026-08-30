@@ -1,0 +1,23 @@
+---
+# URL of the official k3s install script.
+k3s_install_url: "https://get.k3s.io"
+
+# Pin a specific k3s version (e.g. "v1.30.4+k3s1"). Leave empty to install
+# whatever the install script resolves as latest stable. Override in
+# group_vars/all.yml to keep server and agent nodes on the same version.
+k3s_version: ""
+
+# Where k3s expects its config file (shared path for server and agent) and
+# its generated kubeconfig.
+k3s_config_dir: /etc/rancher/k3s
+
+# Where k3s stores runtime data, including the node-token used by agents
+# to join the cluster.
+k3s_data_dir: /var/lib/rancher/k3s
+
+# Permissions applied to the generated /etc/rancher/k3s/k3s.yaml.
+k3s_kubeconfig_mode: "644"
+
+# Local path (on the Ansible control node) where the admin kubeconfig is
+# fetched to.
+k3s_local_kubeconfig_dest: "{{ lookup('env', 'HOME') }}/.kube/config"
